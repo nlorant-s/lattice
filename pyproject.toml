@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lattice-neuro"
+version = "0.1.0"
+description = "Software-Native Neural Middleware"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "pylsl",
+    "pyriemann",
+    "scikit-learn",
+    "numpy",
+    "matplotlib",
+    "mne",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/nlorant-s/lattice"

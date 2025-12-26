@@ -1,0 +1,6 @@
+pylsl
+pyriemann
+scikit-learn
+numpy
+matplotlib
+mne
